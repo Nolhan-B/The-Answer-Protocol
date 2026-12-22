@@ -1,0 +1,39 @@
+{
+  "section": "42",
+  "title": "The Answer Protocol",
+  "featured": true,
+  "period": "2026-09",
+  "stack": [
+    "Rust",
+    "tokio",
+    "Axum",
+    "WebSocket",
+    "TCP"
+  ],
+  "tags": [
+    "systemes",
+    "backend"
+  ],
+  "fr": {
+    "context": "42 — en binôme",
+    "tagline": "Un MUD multijoueur en Rust : un monde partagé, en temps réel, sur TCP.",
+    "description": "Serveur de jeu multijoueur textuel qui implémente le protocole RFC 42TAP. Les joueurs explorent un monde persistant, combattent des PNJ, ramassent des objets, font des quêtes, discutent et forment des groupes. Chaque action est visible en temps réel par les autres joueurs.",
+    "highlights": [
+      "Serveur asynchrone tokio : une tâche par client, état du monde partagé",
+      "Diffusion d'événements par salle, par groupe ou globale",
+      "Client terminal avec autocomplétion et coloration syntaxique",
+      "Client web : Axum + WebSocket en pont vers le serveur TCP, carte interactive"
+    ]
+  },
+  "en": {
+    "context": "42 — pair project",
+    "tagline": "A multiplayer MUD in Rust: one shared world, in real time, over TCP.",
+    "description": "A text-based multiplayer game server implementing the RFC 42TAP protocol. Players explore a persistent world, fight NPCs, pick up items, complete quests, chat and form groups. Every action is visible to other players in real time.",
+    "highlights": [
+      "Async tokio server: one task per client, shared world state",
+      "Event broadcasting per room, per group or globally",
+      "Terminal client with autocompletion and syntax highlighting",
+      "Web client: Axum + WebSocket bridge to the TCP server, interactive map"
+    ]
+  }
+}
